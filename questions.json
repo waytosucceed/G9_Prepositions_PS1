@@ -1,0 +1,182 @@
+{
+  "heading": "G9NL_Prepositions(MCQs)",
+  "topics": [
+    {
+      "heading": "Prepositions",
+      "questions": [
+
+  {
+    "questionNo": 1,
+    "question": ["Identify the function of the underlined prepositional phrase:<br><b><i>“The man with the black hat greeted everyone warmly.”</i></b>"],
+    "options": [
+      { "text": "Adjectival phrase" },
+      { "text": "Adverbial phrase" },
+      { "text": "Nominal phrase" },
+      { "text": "Verb phrase" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": ["Identify the underlined word in the sentence:<br><b><i>“They have been living here <u>since</u> last year.”</i></b>"],
+    "options": [
+      { "text": "Conjunction" },
+      { "text": "Adverb" },
+      { "text": "Preposition" },
+      { "text": "Interjection" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": ["What is the grammatical function of the underlined phrase?<br><b><i>“It is peaceful <u>under the bridge.</u>”</i></b>"],
+    "options": [
+      { "text": "Adjectival phrase" },
+      { "text": "Adverbial phrase" },
+      { "text": "Nominal phrase" },
+      { "text": "Verb phrase" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": ["Which of the following words is a preposition?<br><b><i>“She looked through the window silently.”</i></b>"],
+    "options": [
+      { "text": "looked" },
+      { "text": "through" },
+      { "text": "window" },
+      { "text": "silently" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": ["Identify the type of preposition in the sentence:<br><b><i>“He arrived <u>after</u> the meeting.”</i></b>"],
+    "options": [
+      { "text": "Preposition of Time" },
+      { "text": "Preposition of Place" },
+      { "text": "Preposition of Direction" },
+      { "text": "Preposition of Manner" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": ["Identify the function of the underlined prepositional phrase:<br><b><i>“She answered the question <u>with</u> confidence.”</i></b>"],
+    "options": [
+      { "text": "Adjectival phrase" },
+      { "text": "Adverbial phrase" },
+      { "text": "Nominal phrase" },
+      { "text": "Verb phrase" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": ["Identify the underlined word in the sentence:<br><b><i>“He had been waiting <u>before</u> the gates opened.”</i></b>"],
+    "options": [
+      { "text": "Conjunction" },
+      { "text": "Adverb" },
+      { "text": "Preposition" },
+      { "text": "Adjective" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": ["Determine the function of the underlined phrase:<br><b><i>“The flowers <u>in the garden</u> are blooming.”</i></b>"],
+    "options": [
+      { "text": "Adjectival phrase" },
+      { "text": "Adverbial phrase" },
+      { "text": "Nominal phrase" },
+      { "text": "Verb phrase" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": ["Which sentence contains a preposition of place?"],
+    "options": [
+      { "text": "She arrived after lunch." },
+      { "text": "He walked into the room." },
+      { "text": "The book is under the desk." },
+      { "text": "She spoke with confidence." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": ["Identify the underlined word in the sentence:<br><b><i>“She stepped <u>outside</u> and looked around.”</i></b>"],
+    "options": [
+      { "text": "Preposition" },
+      { "text": "Adverb" },
+      { "text": "Conjunction" },
+      { "text": "Noun" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": ["Complete the following sentence with the most appropriate word:<br><b><i>The author’s argument was praised for its clarity and ________, making even complex ideas easy to understand.</i></b>"],
+    "options": [
+      { "text": "Amethysts" },
+      { "text": "Perspicuity" },
+      { "text": "Inured" },
+      { "text": "Grow On" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": ["What is the meaning of the word Inured?"],
+    "options": [
+      { "text": "To become gradually liked over time" },
+      { "text": "To be accustomed to something difficult or unpleasant" },
+      { "text": "A type of precious gemstone" },
+      { "text": "The quality of being extremely clear and precise" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": ["Complete the following sentence with the correct idiom:<br><b><i>At first, the new student seemed quiet and distant, but over time, she began to ________ everyone in the class.</i></b>"],
+    "options": [
+      { "text": "Grow From" },
+      { "text": "Inured" },
+      { "text": "Grow On" },
+      { "text": "Amethysts" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 14,
+    "question": ["What does the phrase Grow From most nearly mean?"],
+    "options": [
+      { "text": "To develop or originate from something" },
+      { "text": "To become more pleasant over time" },
+      { "text": "To become resistant to difficulty" },
+      { "text": "To describe something valuable and rare" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": ["Complete the following sentence with the most appropriate word:<br><b><i>The necklace, adorned with sparkling ________, caught everyone’s attention at the exhibition.</i></b>"],
+    "options": [
+      { "text": "Perspicuity" },
+      { "text": "Grow On" },
+      { "text": "Amethysts" },
+      { "text": "Inured" }
+    ],
+    "answer": 2
+  }
+
+
+]
+
+
+
+
+    }
+  ]
+}
